@@ -21,7 +21,4 @@ Tornar a landing page visualmente impactante e fluida, no mesmo nível de qualid
 2. Usar **Anime.js** para animações de interface, scroll e micro-interações.
 3. Manter a estrutura e o conteúdo atuais como base.
 4. Organizar o código de forma limpa e manutenível.
-
----
-
-**Contato:** contato@gottcured.com
+5. Colocar num formato adaptavel para celular, tablet e computador
