@@ -20,9 +20,26 @@ Tornar a landing page visualmente impactante e fluida, no mesmo nível de qualid
 
 1. Integrar **Three.js** (preferencialmente com React Three Fiber) para elementos 3D e cenas interativas.
 2. Usar **Anime.js** para animações de interface, scroll e micro-interações.
-3. Atualizar a seção de **Portfólio / Soluções** com a lista oficial abaixo.
-4. Organizar o código de forma limpa e manutenível.
-5. Garantir responsividade completa.
+3. **Adicionar animações de entrada** (entrada suave de textos, cards, seções e elementos ao entrar na viewport).
+4. Atualizar a seção de **Portfólio / Soluções** com a lista oficial abaixo.
+5. Organizar o código de forma limpa e manutenível.
+6. Garantir responsividade completa.
+
+---
+
+## Animações de Entrada (obrigatório)
+
+Implementar com **Anime.js**:
+
+- Textos e títulos devem aparecer com fade + leve translateY (ou similar)
+- Cards do portfólio devem entrar com stagger (um após o outro)
+- Seções principais devem ter reveal suave ao scroll
+- Respeitar `prefers-reduced-motion` (desativar ou simplificar animações quando o usuário preferir menos movimento)
+- Animações devem ser leves, elegantes e não atrapalhar a leitura
+
+Sugestão de abordagem:
+- Usar Intersection Observer + Anime.js
+- Ou timeline do Anime.js controlada por scroll
 
 ---
 
@@ -40,7 +57,7 @@ Tornar a landing page visualmente impactante e fluida, no mesmo nível de qualid
 
 > **Nota importante:**  
 > O arquivo `Institucional-Gottcured-Health-Tech.html` atual é um artefato compilado (bundle React + assets em base64).  
-> Para atualizar o portfólio de forma sustentável, o desenvolvedor deve migrar para um projeto React + Vite e usar a lista acima como fonte da verdade.
+> Para atualizar o portfólio e adicionar animações de forma sustentável, o desenvolvedor deve migrar para um projeto React + Vite e usar a lista acima como fonte da verdade.
 
 ---
 
