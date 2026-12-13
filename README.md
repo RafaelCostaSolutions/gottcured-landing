@@ -22,9 +22,10 @@ Tornar a landing page visualmente impactante e fluida, no mesmo nível de qualid
 2. Usar **Anime.js** para animações de interface, scroll e micro-interações.
 3. **Adicionar animações de entrada** (entrada suave de textos, cards, seções e elementos ao entrar na viewport).
 4. **Adicionar animações de transição de página** (transições suaves entre Home e páginas de produto / seções).
-5. Atualizar a seção de **Portfólio / Soluções** com a lista oficial abaixo.
-6. Organizar o código de forma limpa e manutenível.
-7. Garantir responsividade completa.
+5. **Explorar e implementar microinterações de botão** (hover, press, focus e feedback visual elegante).
+6. Atualizar a seção de **Portfólio / Soluções** com a lista oficial abaixo.
+7. Organizar o código de forma limpa e manutenível.
+8. Garantir responsividade completa.
 
 ---
 
@@ -44,16 +45,25 @@ Implementar com **Anime.js**:
 
 Implementar com **Anime.js**:
 
-- Transição suave ao navegar da Home para a página de detalhe de um produto (ex: GC Robotics, GC Intelligence, etc.)
+- Transição suave ao navegar da Home para a página de detalhe de um produto
 - Transição de volta (botão "Voltar") também animada
-- Preferência por fade + leve movimento (translateY ou scale) em vez de slides pesados
+- Preferência por fade + leve movimento (translateY ou scale)
 - Evitar flash branco ou conteúdo “pulando”
 - Manter a header/navegação estável durante a transição
 - Respeitar `prefers-reduced-motion`
 
-Sugestão de abordagem:
-- Controlar a troca de view com estado React + Anime.js (timeline de saída → troca de conteúdo → timeline de entrada)
-- Ou usar uma biblioteca de page transitions leve em cima do Anime.js
+---
+
+## Microinterações de Botão (obrigatório)
+
+Explorar e implementar microinterações elegantes nos botões principais usando **Anime.js** (ou CSS + Anime.js quando fizer sentido):
+
+- Hover com escala sutil, mudança de cor ou elevação
+- Efeito de press/active (feedback ao clicar)
+- Focus visible acessível e bonito
+- Botões principais: “Conhecer o produto”, “Voltar”, WhatsApp, CTAs de contato
+- Microinterações devem ser rápidas (150–300ms) e sofisticadas
+- Não exagerar (manter a identidade limpa da marca)
 
 ---
 
