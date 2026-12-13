@@ -21,9 +21,10 @@ Tornar a landing page visualmente impactante e fluida, no mesmo nível de qualid
 1. Integrar **Three.js** (preferencialmente com React Three Fiber) para elementos 3D e cenas interativas.
 2. Usar **Anime.js** para animações de interface, scroll e micro-interações.
 3. **Adicionar animações de entrada** (entrada suave de textos, cards, seções e elementos ao entrar na viewport).
-4. Atualizar a seção de **Portfólio / Soluções** com a lista oficial abaixo.
-5. Organizar o código de forma limpa e manutenível.
-6. Garantir responsividade completa.
+4. **Adicionar animações de transição de página** (transições suaves entre Home e páginas de produto / seções).
+5. Atualizar a seção de **Portfólio / Soluções** com a lista oficial abaixo.
+6. Organizar o código de forma limpa e manutenível.
+7. Garantir responsividade completa.
 
 ---
 
@@ -34,12 +35,25 @@ Implementar com **Anime.js**:
 - Textos e títulos devem aparecer com fade + leve translateY (ou similar)
 - Cards do portfólio devem entrar com stagger (um após o outro)
 - Seções principais devem ter reveal suave ao scroll
-- Respeitar `prefers-reduced-motion` (desativar ou simplificar animações quando o usuário preferir menos movimento)
+- Respeitar `prefers-reduced-motion`
 - Animações devem ser leves, elegantes e não atrapalhar a leitura
 
+---
+
+## Animações de Transição de Página (obrigatório)
+
+Implementar com **Anime.js**:
+
+- Transição suave ao navegar da Home para a página de detalhe de um produto (ex: GC Robotics, GC Intelligence, etc.)
+- Transição de volta (botão "Voltar") também animada
+- Preferência por fade + leve movimento (translateY ou scale) em vez de slides pesados
+- Evitar flash branco ou conteúdo “pulando”
+- Manter a header/navegação estável durante a transição
+- Respeitar `prefers-reduced-motion`
+
 Sugestão de abordagem:
-- Usar Intersection Observer + Anime.js
-- Ou timeline do Anime.js controlada por scroll
+- Controlar a troca de view com estado React + Anime.js (timeline de saída → troca de conteúdo → timeline de entrada)
+- Ou usar uma biblioteca de page transitions leve em cima do Anime.js
 
 ---
 
@@ -57,7 +71,7 @@ Sugestão de abordagem:
 
 > **Nota importante:**  
 > O arquivo `Institucional-Gottcured-Health-Tech.html` atual é um artefato compilado (bundle React + assets em base64).  
-> Para atualizar o portfólio e adicionar animações de forma sustentável, o desenvolvedor deve migrar para um projeto React + Vite e usar a lista acima como fonte da verdade.
+> Para implementar animações e o novo portfólio de forma sustentável, o desenvolvedor deve migrar para um projeto React + Vite.
 
 ---
 
