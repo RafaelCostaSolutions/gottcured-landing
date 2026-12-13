@@ -1,0 +1,51 @@
+[
+  {
+    "id": "intelligence",
+    "name": "GC Intelligence",
+    "fullName": "GC Intelligence — Inteligência Artificial e Gestão em Saúde",
+    "area": "Inteligência artificial e gestão em saúde",
+    "description": "Software modular com inteligência artificial multiagente para integrar informações, monitorar operações, prever gargalos e auxiliar decisões em hospitais, clínicas e laboratórios humanos e veterinários."
+  },
+  {
+    "id": "robotics",
+    "name": "GC Robotics",
+    "fullName": "GC Robotics — Robótica Médica e Cirurgia Assistida",
+    "area": "Robótica médica e cirurgia assistida",
+    "description": "Plataforma de assistência robótica para procedimentos cirúrgicos e intervencionistas, com braços robóticos, posicionamento de instrumentos e controle assistido pelo profissional."
+  },
+  {
+    "id": "protese",
+    "name": "GC Prótese",
+    "fullName": "GC Prótese — Próteses e Substituição Funcional",
+    "area": "Próteses e substituição funcional",
+    "description": "Desenvolvimento de próteses biomecatrônicas e dispositivos protéticos inteligentes, com sensores, sistemas de controle e integração entre engenharia mecânica, eletrônica e inteligência artificial."
+  },
+  {
+    "id": "motion",
+    "name": "GC Motion",
+    "fullName": "GC Motion — Mobilidade, Biomimética e Reabilitação",
+    "area": "Mobilidade, biomimética e reabilitação",
+    "description": "Dispositivos biomecatrônicos e sistemas inteligentes de reabilitação e assistência motora, incluindo tecnologias vestíveis, órteses ativas e equipamentos de suporte à mobilidade."
+  },
+  {
+    "id": "biomaterials",
+    "name": "GC BioMaterials",
+    "fullName": "GC BioMaterials — Biomateriais e Engenharia de Tecidos",
+    "area": "Biomateriais e engenharia de tecidos",
+    "description": "Pesquisa e desenvolvimento de biomateriais avançados e soluções de engenharia de tecidos para regeneração e suporte biológico."
+  },
+  {
+    "id": "nano",
+    "name": "GC Nano",
+    "fullName": "GC Nano — Nanotecnologia e Nanorrobótica Médica",
+    "area": "Nanotecnologia e nanorrobótica médica",
+    "description": "Nanotecnologia e nanorrobótica aplicadas à medicina para diagnóstico, entrega de fármacos e intervenções em escala molecular."
+  },
+  {
+    "id": "regenera",
+    "name": "GC Regenera",
+    "fullName": "GC Regenera — Regeneração de Órgãos e Tecidos",
+    "area": "Regeneração de órgãos e tecidos",
+    "description": "Tecnologias e plataformas voltadas à regeneração de órgãos e tecidos, unindo biologia, engenharia e inteligência artificial."
+  }
+]
