@@ -1,4 +1,4 @@
-import type { Family } from '../data/families'
+import type { Family } from '../data/portfolio'
 
 export default function FamilyCard({ family }: { family: Family }) {
     return (
