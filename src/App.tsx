@@ -3,6 +3,7 @@ import Intro from './sections/Intro'
 import Solution from './sections/Solution'
 import Portfolio from './sections/Portfolio'
 import {Header} from './components/Header'
+import WhatsAppButton from './components/WhatsAppButton'
 
 function App() {
   return (
@@ -12,6 +13,7 @@ function App() {
       <Intro />
       <Solution />
       <Portfolio/>
+      <WhatsAppButton />
 
     </>
   )
