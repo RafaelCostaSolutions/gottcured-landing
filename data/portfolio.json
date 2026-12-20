@@ -1,6 +1,7 @@
 [
   {
     "id": "intelligence",
+    "image": "/imagens/portfolio-intelligence.webp",
     "name": "GC Intelligence",
     "fullName": "GC Intelligence — Inteligência Artificial e Gestão em Saúde",
     "area": "Inteligência artificial e gestão em saúde",
@@ -9,12 +10,14 @@
   {
     "id": "robotics",
     "name": "GC Robotics",
+    "image": "/imagens/portfolio-robotics.webp",
     "fullName": "GC Robotics — Robótica Médica e Cirurgia Assistida",
     "area": "Robótica médica e cirurgia assistida",
     "description": "Plataforma de assistência robótica para procedimentos cirúrgicos e intervencionistas, com braços robóticos, posicionamento de instrumentos e controle assistido pelo profissional."
   },
   {
     "id": "protese",
+    "image": "/imagens/portfolio-protese.webp",
     "name": "GC Prótese",
     "fullName": "GC Prótese — Próteses e Substituição Funcional",
     "area": "Próteses e substituição funcional",
@@ -22,6 +25,7 @@
   },
   {
     "id": "motion",
+    "image": "/imagens/portfolio-motion.webp",
     "name": "GC Motion",
     "fullName": "GC Motion — Mobilidade, Biomimética e Reabilitação",
     "area": "Mobilidade, biomimética e reabilitação",

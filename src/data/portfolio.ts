@@ -6,6 +6,7 @@ export type Family = {
   fullName: string
   area: string
   description: string
+  image?: string
 }
 
 export const families: Family[] = portfolio
