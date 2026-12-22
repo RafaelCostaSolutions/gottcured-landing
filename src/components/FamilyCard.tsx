@@ -10,6 +10,8 @@ export default function FamilyCard({ family }: FamilyCardProps) {
           <img
             src={family.image}
             alt={family.name}
+            loading="lazy"
+            decoding="async"
             className="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-[1.02]"
           />
         ) : (

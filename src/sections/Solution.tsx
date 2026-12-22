@@ -1,3 +1,5 @@
+import { useEffect, useRef } from 'react'
+
 const solutions = [
   {
     title: 'Planejamento, gerenciamento e decisão',
@@ -16,9 +18,58 @@ const solutions = [
   },
 ]
 
-const reduceMotion =
-  typeof window !== 'undefined' &&
-  window.matchMedia('(prefers-reduced-motion: reduce)').matches
+type SolutionCardProps = {
+  title: string
+  video: string
+  poster: string
+}
+
+function SolutionCard({ title, video, poster }: SolutionCardProps) {
+  const videoRef = useRef<HTMLVideoElement>(null)
+
+  useEffect(() => {
+    const el = videoRef.current
+    if (!el) return
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+
+    // Toca o vídeo só quando ele está visível na tela e pausa quando sai.
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          el.play().catch(() => {})
+        } else {
+          el.pause()
+        }
+      },
+      { threshold: 0.25 },
+    )
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [])
+
+  return (
+    <article className="relative h-[86vh] min-h-[560px] overflow-hidden rounded-[20px] bg-black">
+      <video
+        ref={videoRef}
+        className="absolute inset-0 h-full w-full object-cover"
+        poster={poster}
+        muted
+        loop
+        playsInline
+        preload="none"
+        aria-hidden="true"
+      >
+        <source src={video} type="video/mp4" />
+      </video>
+      <div className="absolute inset-0 bg-black/55" />
+      <div className="absolute inset-x-0 bottom-0 flex flex-col justify-end p-6 sm:p-12">
+        <h3 className="max-w-[800px] text-[38px] leading-[1.05] font-bold tracking-tight text-white sm:text-[64px]">
+          {title}
+        </h3>
+      </div>
+    </article>
+  )
+}
 
 export default function Solution() {
   return (
@@ -32,29 +83,12 @@ export default function Solution() {
       </div>
       <div className="space-y-3 px-3 pb-3">
         {solutions.map((item) => (
-          <article
+          <SolutionCard
             key={item.title}
-            className="relative h-[86vh] min-h-[560px] overflow-hidden rounded-[20px] bg-black"
-          >
-            <video
-              className="absolute inset-0 h-full w-full object-cover"
-              poster={item.poster}
-              autoPlay={!reduceMotion}
-              muted
-              loop
-              playsInline
-              preload="metadata"
-              aria-hidden="true"
-            >
-              <source src={item.video} type="video/mp4" />
-            </video>
-            <div className="absolute inset-0 bg-black/55" />
-            <div className="absolute inset-x-0 bottom-0 flex flex-col justify-end p-6 sm:p-12">
-              <h3 className="max-w-[800px] text-[38px] leading-[1.05] font-bold tracking-tight text-white sm:text-[64px]">
-                {item.title}
-              </h3>
-            </div>
-          </article>
+            title={item.title}
+            video={item.video}
+            poster={item.poster}
+          />
         ))}
       </div>
     </section>
