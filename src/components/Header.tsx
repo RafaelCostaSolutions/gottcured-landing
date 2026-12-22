@@ -6,7 +6,7 @@ export default function Header() {
     >
       <div className="mx-auto flex h-[72px] max-w-[1160px] items-center justify-between px-5">
         <a href="#inicio" className="flex items-center gap-2.5" aria-label="GottCured">
-          <img src="/imagens/logo-gc.png" alt="GottCured" className="h-8 w-auto object-contain" />
+          <img src="/imagens/logo-gc.png" alt="GottCured" className="h-8 w-auto object-contain" /> GottCured
         </a>
         <nav className="flex items-center gap-7 text-[15px] font-medium text-[#111111]">
           <a href="#solucoes" className="hover:text-[#0F3D3E]">Soluções</a>
